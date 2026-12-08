@@ -27,4 +27,3 @@ campbase-web/
 └── README.md            # Опис проєкту та документація репозиторію
 =======
 # campbase-web
->>>>>>> ee9289102f2f2602743cad77fb9b8e7bfe07518a
