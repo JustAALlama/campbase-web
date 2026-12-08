@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Для вожатих — CampBase</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">CampBase</a>
+      <div class="header-actions">
+        <nav aria-label="Навігація за ролями та розділами">
+          <ul class="nav-list">
+            <li><a href="index.html">Для всіх</a></li>
+            <li><a href="parents.html">Для батьків</a></li>
+            <li><a href="admin.html">Для адміністрації</a></li>
+            <li><a class="active" href="counselors.html">Для вожатих</a></li>
+          </ul>
+        </nav>
+        <div class="dropdown">
+          <button
+            class="dropdown-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="general-menu"
+          >
+            Інформація ▾
+          </button>
+          <ul class="dropdown-menu" id="general-menu">
+            <li><a href="shifts.html">Зміни та програми</a></li>
+            <li><a href="about.html">Про табір та безпека</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <span class="status-badge">Розділ для вожатих</span>
+        <h1>Ключові можливості для вожатих</h1>
+        <p>
+          Зручний інтерфейс об’єднує робочі дані вашого табору та зміни, розклад і взаємодію з програмою в одному місці.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Інформація про зарплату та оргзбірки</h3>
+            <p>Вам буде доступна актуальна інформація про нарахування зарплати та умови роботи на зміні.</p>
+            <p>У кабінеті зручно переглядати розклад організаційних збірок і важливих зустрічей команди табору.</p>
+          </article>
+          <article class="card">
+            <h3>Програма з дітьми під рукою</h3>
+            <p>Вам буде доступна поточна програма з дітьми, розклад вашого загону та ключові події дня.</p>
+            <p>Ви бачите план роботи без потреби шукати файли в різних чатах чи нотатках.</p>
+          </article>
+          <article class="card">
+            <h3>Список занять та власні ініціативи</h3>
+            <p>Вам буде доступний загальний список занять обраної зміни з можливістю взяти активність на себе.</p>
+            <p>Ви також можете запропонувати власне заняття та передати запит адміністрації табору на погодження.</p>
+          </article>
+        </div>
+
+        <div style="margin-top: 24px;">
+          <a class="btn" href="application.html">Почати роботу</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 CampBase. Платформа-агрегатор для організації табірних змін.</p>
+      <p><a href="contacts.html">Зв’язатися з платформою та таборами</a></p>
+    </div>
+  </footer>
+</body>
+</html>

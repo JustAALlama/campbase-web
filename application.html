@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Реєстрація та початок роботи — CampBase</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">CampBase</a>
+      <div class="header-actions">
+        <nav aria-label="Навігація за ролями та розділами">
+          <ul class="nav-list">
+            <li><a href="index.html">Для всіх</a></li>
+            <li><a href="parents.html">Для батьків</a></li>
+            <li><a href="admin.html">Для адміністрації</a></li>
+            <li><a href="counselors.html">Для вожатих</a></li>
+          </ul>
+        </nav>
+        <div class="dropdown">
+          <button
+            class="dropdown-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="general-menu"
+          >
+            Інформація ▾
+          </button>
+          <ul class="dropdown-menu" id="general-menu">
+            <li><a href="shifts.html">Зміни та програми</a></li>
+            <li><a href="about.html">Про табір та безпека</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <span class="status-badge">Початок роботи в системі</span>
+        <h1>Реєстрація на платформі CampBase</h1>
+        <p>
+          Оберіть вашу роль у системі, вкажіть контактні дані та табір-партнер, до якого ви належите або подаєте заявку. Поля анкети автоматично підлаштуються під обрану роль.
+        </p>
+
+        <form class="form-box" id="registration-form" action="#" method="post">
+          <h2>1. Роль та належність до табору</h2>
+
+          <div class="form-group">
+            <label for="user-role">Роль реєстрації</label>
+            <select id="user-role" name="role" required>
+              <option value="parent">Батьки / законний представник</option>
+              <option value="admin">Адміністрація табору</option>
+              <option value="counselor">Вожатий / інструктор</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="camp-select">Табір на платформі</label>
+            <select id="camp-select" name="camp" required>
+              <option value="zelenyi-bir">Табір «Зелений бір» (Київська обл.)</option>
+              <option value="sonyachnyi-bereh">Табір «Сонячний берег» (Полтавська обл.)</option>
+              <option value="girskyi-obriy">Табір «Гірський обрій» (Івано-Франківська обл.)</option>
+              <option value="karpatskyi-dvir">Табір «Карпатський двір» (Львівська обл.)</option>
+            </select>
+          </div>
+
+          <h2>2. Контактні дані</h2>
+
+          <div class="form-group">
+            <label for="user-name">Прізвище, ім’я та по батькові</label>
+            <input id="user-name" name="full_name" type="text" placeholder="Коваленко Олена Сергіївна" required>
+          </div>
+
+          <div class="form-group">
+            <label for="user-phone">Контактний телефон</label>
+            <input id="user-phone" name="phone" type="tel" placeholder="+38 (067) 123-45-67" required>
+          </div>
+
+          <div class="form-group">
+            <label for="user-email">Електронна пошта</label>
+            <input id="user-email" name="email" type="email" placeholder="user@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="user-password">Пароль для входу в кабінет</label>
+            <input id="user-password" name="password" type="password" minlength="6" placeholder="Мінімум 6 символів" required>
+          </div>
+
+          <!-- Блок для батьків -->
+          <div data-role-block="parent">
+            <h2>3. Дані дитини та зміни</h2>
+
+            <div class="form-group">
+              <label for="shift-select">Бажана зміна</label>
+              <select id="shift-select" name="shift" data-required-when-visible>
+                <option value="summer-1">Літня зміна 1: «Лісова експедиція» (01.06.2026 – 14.06.2026)</option>
+                <option value="summer-2">Літня зміна 2: «Майстерня ідей» (18.06.2026 – 01.07.2026)</option>
+                <option value="summer-3">Літня зміна 3: «Великий старт» (05.07.2026 – 18.07.2026)</option>
+                <option value="winter-1">Зимова зміна 1: «Сніговий компас» (03.01.2027 – 12.01.2027)</option>
+                <option value="winter-2">Зимова зміна 2: «Зимова лабораторія» (15.01.2027 – 24.01.2027)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="child-name">Прізвище та ім’я дитини</label>
+              <input id="child-name" name="child_name" type="text" placeholder="Коваленко Максим" data-required-when-visible>
+            </div>
+
+            <div class="form-group">
+              <label for="child-birthdate">Дата народження дитини</label>
+              <input id="child-birthdate" name="child_birthdate" type="date" data-required-when-visible>
+            </div>
+
+            <div class="form-group">
+              <label for="child-medical">Алергії та інша важлива інформація про дитину</label>
+              <textarea
+                id="child-medical"
+                name="child_medical_notes"
+                rows="4"
+                placeholder="Вкажіть харчові або медикаментозні алергії, хронічні стани, особливості харчування чи важливі примітки для супроводу"
+              ></textarea>
+            </div>
+          </div>
+
+          <!-- Блок для адміністрації -->
+          <div data-role-block="admin" hidden>
+            <h2>3. Роль у команді адміністрації</h2>
+
+            <div class="form-group">
+              <label for="admin-position">Роль, на яку ви подаєтесь</label>
+              <select id="admin-position" name="admin_position" data-required-when-visible>
+                <option value="shift-director">Керівник зміни / старший адміністратор</option>
+                <option value="applications-manager">Менеджер заявок та комунікації з батьками</option>
+                <option value="accommodation-coordinator">Координатор загонів та розселення</option>
+                <option value="program-methodist">Методист програми та розкладу активностей</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="admin-comment">Короткий коментар або досвід координації</label>
+              <textarea
+                id="admin-comment"
+                name="admin_comment"
+                rows="3"
+                placeholder="Уточніть ваші обов’язки або досвід роботи в організації таборів"
+              ></textarea>
+            </div>
+          </div>
+
+          <!-- Блок для вожатого -->
+          <div data-role-block="counselor" hidden>
+            <h2>3. Профіль та навички вожатого</h2>
+
+            <div class="form-group">
+              <label for="counselor-skills">Ваші навички та напрямки активностей</label>
+              <textarea
+                id="counselor-skills"
+                name="counselor_skills"
+                rows="4"
+                placeholder="Опишіть ваші навички: проведення квестів, спортивних ігор, творчих майстер-класів, перша домедична допомога, досвід роботи з певними віковими групами тощо"
+                data-required-when-visible
+              ></textarea>
+            </div>
+          </div>
+
+          <button class="btn" type="submit">Зареєструватися</button>
+          <p class="form-note" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 CampBase. Платформа-агрегатор для організації табірних змін.</p>
+      <p><a href="about.html">Умови та документи для реєстрації</a></p>
+    </div>
+  </footer>
+</body>
+</html>

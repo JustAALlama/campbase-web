@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Для адміністрації — CampBase</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">CampBase</a>
+      <div class="header-actions">
+        <nav aria-label="Навігація за ролями та розділами">
+          <ul class="nav-list">
+            <li><a href="index.html">Для всіх</a></li>
+            <li><a href="parents.html">Для батьків</a></li>
+            <li><a class="active" href="admin.html">Для адміністрації</a></li>
+            <li><a href="counselors.html">Для вожатих</a></li>
+          </ul>
+        </nav>
+        <div class="dropdown">
+          <button
+            class="dropdown-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="general-menu"
+          >
+            Інформація ▾
+          </button>
+          <ul class="dropdown-menu" id="general-menu">
+            <li><a href="shifts.html">Зміни та програми</a></li>
+            <li><a href="about.html">Про табір та безпека</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <span class="status-badge">Розділ для адміністрації</span>
+        <h1>Ключові можливості для адміністрації таборів</h1>
+        <p>
+          Кожна команда організаторів керує своїми таборами, змінами, заявками та загонами в межах єдиної системи без зайвого розпорошення даних.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Відсутність сторонніх чатів</h3>
+            <p>Вся робоча комунікація вашого табору відбувається в системі, а не в десятках окремих месенджерів.</p>
+            <p>Запити, списки та зміни статусів залишаються структурованими й під контролем.</p>
+          </article>
+          <article class="card">
+            <h3>Сповіщення про дії та запити батьків</h3>
+            <p>Вам надходитимуть повідомлення про нові заявки на ваші зміни, оновлення даних та звернення батьків.</p>
+            <p>Ви швидко реагуєте на запити та бачите поточну завантаженість кожної зміни.</p>
+          </article>
+          <article class="card">
+            <h3>Сповіщення про дії та запити вожатих</h3>
+            <p>Ви отримуєте сповіщення про пропозиції занять, відмітки та запити від команди вашого табору.</p>
+            <p>Узгодження розкладу й організаційних питань відбувається в єдиному робочому полі.</p>
+          </article>
+        </div>
+
+        <div style="margin-top: 24px;">
+          <a class="btn" href="application.html">Почати роботу</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 CampBase. Платформа-агрегатор для організації табірних змін.</p>
+      <p><a href="contacts.html">Зв’язатися з платформою та таборами</a></p>
+    </div>
+  </footer>
+</body>
+</html>
