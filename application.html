@@ -54,6 +54,7 @@
           <div class="form-group">
             <label for="user-role">Роль реєстрації</label>
             <select id="user-role" name="role" required>
+              <option value="">Оберіть роль</option>
               <option value="parent">Батьки / законний представник</option>
               <option value="admin">Адміністрація табору</option>
               <option value="counselor">Вожатий / інструктор</option>
@@ -63,6 +64,7 @@
           <div class="form-group">
             <label for="camp-select">Табір на платформі</label>
             <select id="camp-select" name="camp" required>
+              <option value="">Оберіть табір</option>
               <option value="zelenyi-bir">Табір «Зелений бір» (Київська обл.)</option>
               <option value="sonyachnyi-bereh">Табір «Сонячний берег» (Полтавська обл.)</option>
               <option value="girskyi-obriy">Табір «Гірський обрій» (Івано-Франківська обл.)</option>
@@ -93,12 +95,13 @@
           </div>
 
           <!-- Блок для батьків -->
-          <div data-role-block="parent">
+          <div data-role-block="parent" hidden>
             <h2>3. Дані дитини та зміни</h2>
 
             <div class="form-group">
               <label for="shift-select">Бажана зміна</label>
               <select id="shift-select" name="shift" data-required-when-visible>
+                <option value="">Оберіть зміну</option>
                 <option value="summer-1">Літня зміна 1: «Лісова експедиція» (01.06.2026 – 14.06.2026)</option>
                 <option value="summer-2">Літня зміна 2: «Майстерня ідей» (18.06.2026 – 01.07.2026)</option>
                 <option value="summer-3">Літня зміна 3: «Великий старт» (05.07.2026 – 18.07.2026)</option>
@@ -135,6 +138,7 @@
             <div class="form-group">
               <label for="admin-position">Роль, на яку ви подаєтесь</label>
               <select id="admin-position" name="admin_position" data-required-when-visible>
+                <option value="">Оберіть роль в адміністрації</option>
                 <option value="shift-director">Керівник зміни / старший адміністратор</option>
                 <option value="applications-manager">Менеджер заявок та комунікації з батьками</option>
                 <option value="accommodation-coordinator">Координатор загонів та розселення</option>
